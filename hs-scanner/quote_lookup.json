@@ -168,12 +168,6 @@
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=662b7b0c14e68f9840106f9d/execution-documents/6b0e99fd2c55e7f2dc48fda6/17967803-4eb0-4d22-b66b-d06cd6dd3435-CI XQAMZAIR1226236418 (James White).XLSX"
   },
   {
-    "quoteId": "XQAMZLCL102626532M",
-    "exportsInvoiceValue": 2904.96,
-    "shipper": "abc technologies",
-    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=69036ff10c84936a3bba7e96/execution-documents/6ad5b31c8685b3dcb81c6993/992d9678-ba20-46dd-b942-6cb17eee79ad-Export Commercial Invoice - Excel_XQAMZLCL102626532M.xlsx"
-  },
-  {
     "quoteId": "XQAMZLCL102626763M",
     "exportsInvoiceValue": 4946.0,
     "shipper": "amit bhandari",
@@ -438,10 +432,28 @@
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=691b0dae2d2885d145cbfce6/execution-documents/6ab535b3f341d4f7b2d50f33/786658d4-7215-44d1-8a0a-474d9fd01bc3-Import Commercial Invoice - Excel_XQAMZFCL092625744M.xlsx"
   },
   {
+    "quoteId": "XQAMZLCL102626506M",
+    "exportsInvoiceValue": 9300.0,
+    "shipper": "shubham swami_bobby",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6944099cd92ae2ba7369ee1d/bookings-docs/6ad30f183aba8b8fc54fe116/b3cee366-4b3d-4684-b324-c0f71525e617.xlsx"
+  },
+  {
+    "quoteId": "XQAMZLCL102626532M",
+    "exportsInvoiceValue": 2904.96,
+    "shipper": "abc technologies",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=69036ff10c84936a3bba7e96/bookings-docs/6ad5b31c8685b3dcb81c6993/cd9c3517-9afe-465e-a835-4321ebe8892b.xlsx"
+  },
+  {
     "quoteId": "XQLCL102626935",
     "exportsInvoiceValue": 14668.5,
     "shipper": "Katyani Exports (SVA Organics)",
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6413ea6386f8f3d27a499d64/execution-documents/6ae56d9decbb94c67ffe6072/bb6dd532-e9de-4b4d-aae4-bd8f17e52991-Commercial Invoice SAN Group Biotech USA Inc.xlsx"
+  },
+  {
+    "quoteId": "XQAMZLCL102626682M",
+    "exportsInvoiceValue": 13624.1,
+    "shipper": "muhammad talha yousaf",
+    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=69cba66fc86af54d9e759e81/bookings-docs/6ada1418ec4d123502073eae/9297cac3-d2b3-4d64-bbdf-6a193d80462d.xlsx"
   },
   {
     "quoteId": "XQAMZLCL102626838M",
@@ -726,12 +738,6 @@
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=69946b427a5be8c3581d7c52/execution-documents/6a917f093f0130a8820140f9/adfade74-fb40-4e4e-b80c-534cba6849d1-Leather_Hub_Invoice_LH1295-26-27_and_Packing_List_Fixed Up.xlsx"
   },
   {
-    "quoteId": "XQAMZLCL102626682M",
-    "exportsInvoiceValue": 13624.1,
-    "shipper": "muhammad talha yousaf",
-    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=69cba66fc86af54d9e759e81/execution-documents/6ada1418ec4d123502073eae/b3cd4909-c05b-4fa3-aefe-2dae067f744f-Export_Commercial_Invoice_XQAMZLCL102626682M_with_Weights.xlsx"
-  },
-  {
     "quoteId": "XQAMZFCL112627018M",
     "exportsInvoiceValue": 76688.5,
     "shipper": "Madan Mohan textiles",
@@ -742,12 +748,6 @@
     "exportsInvoiceValue": 481.709291,
     "shipper": "rettrose",
     "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6a6cfad60b210b310fac49f1/execution-documents/6a8704bdd0e3d67e90befd36/f14495a4-dfec-49ae-8211-edc8b510abbe-Export Commercial Invoice - Excel_XQAMZLCL082624353M (1).xlsx"
-  },
-  {
-    "quoteId": "XQAMZLCL102626506M",
-    "exportsInvoiceValue": 9300.0,
-    "shipper": "shubham swami_bobby",
-    "url": "https://api.xhipment.com/api/v1/utils/download-report?url=6944099cd92ae2ba7369ee1d/execution-documents/6ad30f183aba8b8fc54fe116/460fb5fc-5118-416d-b574-81888da21307-Export Commercial Invoice - Excel_XQAMZLCL102626506M.xlsx"
   },
   {
     "quoteId": "XQLCL112627180",
